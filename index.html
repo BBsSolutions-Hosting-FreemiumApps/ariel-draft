@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ohm Sweet Home — Sound Journeys for Teams & Special Events. Team experiences that create a ripple effect into the future of your company. Based in Antwerp, available worldwide.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5D1837">
+<title>Ohm Sweet Home — Sound Journeys for Teams &amp; Special Events (Concept)</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bordeaux:#5D1837;
+  --champagne:#B49D6B;
+  --champagne-light:#D9C7A6;
+  --warm-white:#F7F5F0;
+  --antraciet:#343434;
+  --saliegroen:#77816A;
+  --serif:'EB Garamond', Georgia, 'Times New Roman', serif;
+  --sans:'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:var(--sans);
+  background:var(--warm-white);
+  color:var(--antraciet);
+  line-height:1.7;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--bordeaux);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.container{max-width:1120px;margin:0 auto;padding:0 24px;}
+
+.concept-bar{
+  background:var(--bordeaux);
+  color:var(--warm-white);
+  text-align:center;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  padding:9px 16px;
+}
+.concept-bar .dot{color:var(--champagne);}
+
+header.nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,245,240,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(93,24,55,.12);
+}
+.nav-inner{
+  max-width:1120px;margin:0 auto;padding:14px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+}
+.nav-logo img{height:46px;width:auto;}
+.nav-links{display:flex;align-items:center;gap:30px;list-style:none;}
+.nav-links a{
+  font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--antraciet);
+}
+.nav-links a:hover{color:var(--bordeaux);text-decoration:none;}
+.nav-toggle{
+  display:none;background:none;border:none;cursor:pointer;padding:8px;
+}
+.nav-toggle span{display:block;width:24px;height:2px;background:var(--bordeaux);margin:5px 0;transition:.25s;}
+
+section{padding:110px 0;}
+.eyebrow{
+  font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--bordeaux);margin-bottom:18px;display:flex;align-items:center;gap:14px;
+}
+.eyebrow::before{content:"";width:42px;height:2px;background:var(--champagne);display:inline-block;}
+h1,h2,h3{font-family:var(--serif);color:var(--bordeaux);line-height:1.15;font-weight:600;}
+h1{font-size:clamp(2.4rem,5.2vw,3.9rem);margin-bottom:26px;}
+h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:22px;}
+h3{font-size:1.55rem;margin-bottom:14px;}
+p{max-width:68ch;}
+p + p{margin-top:18px;}
+
+.btn{
+  display:inline-block;font-family:var(--sans);font-size:13px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;
+  padding:16px 32px;border-radius:999px;border:2px solid var(--bordeaux);
+  cursor:pointer;transition:.25s;text-decoration:none;
+}
+.btn:hover{text-decoration:none;}
+.btn-primary{background:var(--bordeaux);color:var(--warm-white);}
+.btn-primary:hover{background:#471129;border-color:#471129;}
+.btn-ghost{background:transparent;color:var(--bordeaux);}
+.btn-ghost:hover{background:rgba(93,24,55,.07);}
+.btn-champagne{background:var(--champagne);border-color:var(--champagne);color:var(--bordeaux);}
+.btn-champagne:hover{background:#a58c5c;border-color:#a58c5c;}
+
+.hero{padding:90px 0 110px;overflow:hidden;}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center;
+}
+.hero-copy p.lead{font-size:1.12rem;color:var(--antraciet);margin-bottom:36px;}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;}
+.hero-figure{position:relative;}
+.hero-figure .arcs{
+  position:absolute;top:-46px;right:-40px;width:70%;opacity:.5;z-index:0;
+}
+.hero-figure img{
+  position:relative;z-index:1;border-radius:26px;
+  box-shadow:0 30px 60px -18px rgba(93,24,55,.35);
+  aspect-ratio:4/5;object-fit:cover;width:100%;
+}
+
+.about{background:var(--warm-white);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:50px;}
+.person{
+  background:#fff;border:1px solid rgba(93,24,55,.1);border-radius:22px;
+  padding:44px 40px;box-shadow:0 14px 34px -22px rgba(52,52,52,.25);
+}
+.person .monogram{
+  width:58px;height:58px;border-radius:50%;background:var(--champagne);color:var(--bordeaux);
+  font-family:var(--serif);font-size:1.7rem;font-weight:700;
+  display:flex;align-items:center;justify-content:center;margin-bottom:22px;
+}
+.person h3 span{color:var(--champagne);}
+.person p{font-size:.98rem;}
+
+.experiences{background:#fff;border-top:1px solid rgba(93,24,55,.08);border-bottom:1px solid rgba(93,24,55,.08);}
+.exp-head{max-width:820px;}
+.exp-media{
+  margin:54px 0;border-radius:26px;overflow:hidden;
+  box-shadow:0 24px 50px -24px rgba(93,24,55,.35);
+}
+.exp-media img{width:100%;height:clamp(280px,44vw,520px);object-fit:cover;}
+.exp-body{max-width:760px;}
+.pull-quote{
+  font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,2.6vw,1.8rem);
+  color:var(--bordeaux);line-height:1.4;
+  border-left:4px solid var(--champagne);padding:6px 0 6px 26px;margin:40px 0;
+  max-width:26em;
+}
+.exp-wide{
+  margin-top:60px;border-radius:26px;overflow:hidden;
+}
+.exp-wide img{width:100%;height:clamp(240px,36vw,440px);object-fit:cover;}
+
+.placeholder{
+  margin-top:56px;border:2px dashed var(--champagne);border-radius:18px;
+  background:rgba(180,157,107,.09);padding:30px 34px;max-width:760px;
+}
+.placeholder .ph-tag{
+  display:inline-block;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--bordeaux);background:var(--champagne-light);border-radius:999px;padding:6px 14px;margin-bottom:12px;
+}
+.placeholder p{font-size:.95rem;}
+
+.form-card{
+  margin-top:56px;background:var(--warm-white);border-radius:22px;padding:44px 42px;
+  max-width:640px;border:1px solid rgba(93,24,55,.1);
+}
+.form-card h3{margin-bottom:6px;}
+.form-card .form-sub{font-size:.92rem;margin-bottom:26px;display:block;}
+.field{margin-bottom:20px;}
+.field label{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;color:var(--antraciet);}
+.field label .req{color:var(--bordeaux);}
+.field input,.field textarea{
+  width:100%;padding:14px 16px;border:1px solid #d8d2c6;border-radius:10px;
+  font-family:var(--sans);font-size:15px;background:#fff;color:var(--antraciet);
+}
+.field input:focus,.field textarea:focus{outline:2px solid var(--champagne);border-color:var(--champagne);}
+.field textarea{min-height:140px;resize:vertical;}
+.form-note{font-size:12px;color:#8a8578;margin-top:14px;}
+.form-success{
+  display:none;margin-top:18px;padding:14px 18px;border-radius:10px;
+  background:rgba(119,129,106,.16);color:var(--antraciet);font-size:.92rem;font-weight:600;
+}
+
+.contact{background:var(--bordeaux);color:var(--warm-white);}
+.contact h2,.contact h3{color:var(--warm-white);}
+.contact .eyebrow{color:var(--champagne-light);}
+.contact .eyebrow::before{background:var(--champagne);}
+.contact .subtitle{
+  font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--champagne-light);
+  margin:-8px 0 44px;
+}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;}
+.contact-details{list-style:none;margin-top:8px;}
+.contact-details li{padding:18px 0;border-bottom:1px solid rgba(247,245,240,.18);font-size:1.02rem;}
+.contact-details .label{
+  display:block;font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--champagne);margin-bottom:4px;
+}
+.contact-details a{color:var(--warm-white);font-weight:600;}
+.contact .form-card{background:rgba(247,245,240,.97);}
+
+footer{
+  background:var(--antraciet);color:rgba(247,245,240,.8);
+  padding:46px 0;font-size:.85rem;
+}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;}
+.footer-inner img{height:34px;filter:brightness(0) invert(1) sepia(.4) saturate(2) hue-rotate(-15deg);}
+.footer-nav{display:flex;gap:22px;list-style:none;flex-wrap:wrap;}
+.footer-nav a{color:rgba(247,245,240,.85);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;}
+.footer-note{width:100%;margin-top:18px;padding-top:18px;border-top:1px solid rgba(247,245,240,.15);font-size:.78rem;color:rgba(247,245,240,.55);}
+
+@media (max-width:920px){
+  section{padding:80px 0;}
+  .hero{padding:60px 0 80px;}
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:44px;}
+  .hero-figure{max-width:480px;margin:0 auto;}
+  .hero-figure .arcs{right:-16px;}
+  .nav-toggle{display:block;}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--warm-white);flex-direction:column;align-items:flex-start;
+    gap:0;padding:10px 24px 20px;border-bottom:1px solid rgba(93,24,55,.12);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{width:100%;}
+  .nav-links a{display:block;padding:13px 0;border-bottom:1px solid rgba(93,24,55,.08);}
+  .form-card{padding:34px 26px;}
+}
+</style>
+</head>
+<body>
+
+<div class="concept-bar">Concept <span class="dot">·</span> Proefdraft — this website is a draft, not final yet</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#home" aria-label="Ohm Sweet Home — home">
+      <img src="assets/logo.svg" alt="Ohm Sweet Home logo">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experiences">Team Experiences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Ohm Sweet Home · Sound Journeys</p>
+      <h1>Team experiences that create a ripple effect into the future of your company.</h1>
+      <p class="lead">Sound journeys for teams &amp; special events — live music, high-frequency instruments and immersive soundscapes. Based in Antwerp, available worldwide.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#experiences">Book a Team Experience</a>
+        <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <svg class="arcs" viewBox="0 0 600 420" aria-hidden="true">
+        <path d="M 150 220 A 150 150 0 0 1 450 220" fill="none" stroke="#D9C7A6" stroke-width="18" stroke-linecap="round"/>
+        <path d="M 196 220 A 104 104 0 0 1 404 220" fill="none" stroke="#B49D6B" stroke-width="18" stroke-linecap="round"/>
+        <path d="M 242 220 A 58 58 0 0 1 358 220" fill="none" stroke="#5D1837" stroke-width="18" stroke-linecap="round"/>
+      </svg>
+      <img src="assets/hero.jpg" alt="Ariël and Hero of Ohm Sweet Home, seated among singing bowls in a calm, meditative setting" width="1000" height="1638">
+    </figure>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <p class="eyebrow">About</p>
+    <h2>Meet the sound healers behind Ohm Sweet Home</h2>
+    <div class="about-grid">
+      <article class="person">
+        <div class="monogram" aria-hidden="true">A</div>
+        <h3>Meet Ariël <span>· sound healer</span></h3>
+        <p>Meet Ariël, multidisciplinary musician, artist &amp; sound healer with a voice pure like an angel. After years of studying Jazz Music, Fine Arts, Personal Development &amp; Sound Healing, her personal journey evolved into a deep exploration of sound vibrations and their influence on our well-being.</p>
+      </article>
+      <article class="person">
+        <div class="monogram" aria-hidden="true">H</div>
+        <h3>Meet Hero <span>· sound healer</span></h3>
+        <p>Meet Hero, a multidisciplinary musician, artist &amp; writer. After professional studies in Fine Arts and self-development, he founded the holistic centre The Modern Temple. His true passion brought him back to sound and music. Combining this with shamanism, it melted together in the embodiment of sound healer.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="experiences" id="experiences">
+  <div class="container">
+    <div class="exp-head">
+      <p class="eyebrow">Team Experiences</p>
+      <h2>Sound Journeys for Teams &amp; Special Events</h2>
+    </div>
+    <figure class="exp-media">
+      <img src="assets/singing-bowl.jpg" alt="Singing bowls and crystals ready for a sound journey" width="960" height="853">
+    </figure>
+    <div class="exp-body">
+      <p>Did you ever experience a dream while being awake? Traveling different countries, while being in one place? Or feel as if you were flying with swans or swimming with dolphins? Lying on the beach and feeling the sun, the wind and the singing of the ocean. To deep dive into the jungle with the indigenous tribes. Or find yourself on a trip down memory lane surrounded by singing angels. Welcome to the Sound Journey Experience.</p>
+      <blockquote class="pull-quote">A unique experience of deep relaxation, connection and a feeling of renewal.</blockquote>
+      <p>Are you looking to bring something meaningful and refreshing to your organisation, or create a memorable experience for a special occasion? Our beautifully crafted sound journeys offer an opportunity to step away from the pace of everyday life and revive your imagination. Every journey we offer is unique. We work closely with you to create an experience that aligns with your intentions, your group and your setting. From intimate team sessions to larger corporate events and exclusive VIP experiences, each event is tailored to the people taking part.</p>
+      <p>A mind-blowing experience to create space for renewed focus and strengthen connections between friends or colleagues. Offer your clients something truly special: we bring the experience to life through live music, high-frequency instruments and immersive soundscapes.</p>
+      <p>Give your team or guests the opportunity to pause, recharge and reconnect. An experience that goes beyond the everyday and leaves a lasting impression.</p>
+    </div>
+    <figure class="exp-wide">
+      <img src="assets/team-journey.jpg" alt="A team sound journey: musicians with guitars and singing bowls, participants relaxing on mats" width="1600" height="1957" loading="lazy">
+    </figure>
+    <div class="placeholder">
+      <span class="ph-tag">Te vervolledigen</span>
+      <p><strong>Practical details</strong> — duration, requirements and group size (duur · benodigdheden · groepsgrootte) will be added here once confirmed.</p>
+    </div>
+    <div class="form-card">
+      <h3>Send us a message</h3>
+      <span class="form-sub">Tell us about your team and what you are looking for.</span>
+      <form class="demo-form" action="#" method="post">
+        <div class="field">
+          <label for="exp-name">Name <span class="req">*</span></label>
+          <input type="text" id="exp-name" name="name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="exp-email">Email address <span class="req">*</span></label>
+          <input type="email" id="exp-email" name="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="exp-message">Message <span class="req">*</span></label>
+          <textarea id="exp-message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-note">Draft: this form is not connected to a mailbox yet.</p>
+        <p class="form-success">Thank you! (Demo — in the final version your message will be sent to info@ohmsweethome.eu.)</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <p class="eyebrow">Contact</p>
+    <h2>GET IN TOUCH</h2>
+    <p class="subtitle">A fresh experience for your team</p>
+    <div class="contact-grid">
+      <ul class="contact-details">
+        <li>
+          <span class="label">Phone</span>
+          <a href="tel:+32479085143">+32 479 08 51 43</a>
+        </li>
+        <li>
+          <span class="label">Email</span>
+          <a href="mailto:info@ohmsweethome.eu">info@ohmsweethome.eu</a>
+        </li>
+        <li>
+          <span class="label">Location</span>
+          Based in Antwerp — Available worldwide
+        </li>
+      </ul>
+      <div class="form-card">
+        <h3>Send us a message</h3>
+        <span class="form-sub">Name, email and your message — we will get back to you.</span>
+        <form class="demo-form" action="#" method="post">
+          <div class="field">
+            <label for="ct-name">Name <span class="req">*</span></label>
+            <input type="text" id="ct-name" name="name" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="ct-email">Email address <span class="req">*</span></label>
+            <input type="email" id="ct-email" name="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="ct-message">Message <span class="req">*</span></label>
+            <textarea id="ct-message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-champagne">Send Message</button>
+          <p class="form-note">Draft: this form is not connected to a mailbox yet.</p>
+          <p class="form-success">Thank you! (Demo — in the final version your message will be sent to info@ohmsweethome.eu.)</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <img src="assets/logo-icon.svg" alt="Ohm Sweet Home ripple icon">
+    <ul class="footer-nav">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experiences">Team Experiences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <p>© <span id="year">2026</span> Ohm Sweet Home · info@ohmsweethome.eu</p>
+    <p class="footer-note">Concept / proefdraft — this one-page website is a first draft for review. Fonts: Montserrat (OFL) for body text; EB Garamond (OFL) as a free stand-in for the licensed Advercase headline font. Colours: Bordeaux #5D1837 · Champagne #B49D6B · Warm White #F7F5F0 · Antraciet #343434 · Saliegroen #77816A.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){links.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+  var forms=document.querySelectorAll('.demo-form');
+  for(var i=0;i<forms.length;i++){
+    forms[i].addEventListener('submit',function(e){
+      e.preventDefault();
+      var ok=forms[i].querySelector('.form-success');
+      if(ok){ok.style.display='block';}
+      forms[i].reset();
+    });
+  }
+  document.getElementById('year').textContent=new Date().getFullYear();
+})();
+</script>
+
+</body>
+</html>
