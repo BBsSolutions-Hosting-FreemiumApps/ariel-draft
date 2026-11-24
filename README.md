@@ -41,6 +41,14 @@ Open `index.html` in a browser, or publish this folder via **GitHub Pages** (Set
 - `assets/singing-bowl.jpg` — singing-bowl photo cropped from your own pictures (rights-free, on-brand) for page 3. Can be swapped for a stock photo later.
 - `assets/team-journey.jpg` — provided photo of a team sound journey (page 3).
 
+## Design & accessibility
+
+- Responsive editorial layout with a refined type scale, generous spacing, layered ripple motifs and subtle brand-colour image treatments.
+- Keyboard-friendly mobile navigation with animated open/close states, Escape handling and visible focus styles.
+- Lightweight IntersectionObserver reveals and micro-interactions; all non-essential motion is disabled when `prefers-reduced-motion` is enabled.
+- Semantic landmarks, a skip link, labelled demo forms, live form-status messages and below-fold image lazy loading.
+- No frameworks, external JavaScript, backend or build step; the site remains a single static HTML file with local assets.
+
 ## Files
 
 - `index.html` — the whole site (inline CSS/JS, responsive mobile + desktop).
