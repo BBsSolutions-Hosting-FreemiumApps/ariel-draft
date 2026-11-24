@@ -13,7 +13,7 @@ Open `index.html` in a browser, or publish this folder via **GitHub Pages** (Set
 
 1. **Home** (`#home`) — hero with team photo + headline "Team experiences that create a ripple effect into the future of your company." + CTAs.
 2. **About** (`#about`) — Ariël & Hero.
-3. **Team Experiences** (`#experiences`) — "Sound Journeys for Teams & Special Events", singing-bowl photo, full copy, placeholder for practical details (duur · benodigdheden · groepsgrootte) and a "Send us a message" form (Name* / Email address* / Message*).
+3. **Team Experiences** (`#experiences`) — "Sound Journeys for Teams & Special Events", singing-bowl photo, full copy, placeholder for practical details (duur · benodigdheden · groepsgrootte) and a "Send us a message" button that links to the contact form.
 4. **Contact** (`#contact`) — GET IN TOUCH, +32 479 08 51 43, info@ohmsweethome.eu, Based in Antwerp — Available worldwide, contact form (Name* / Email address* / Message*).
 
 ## Brand (from the Canva brand board)
@@ -46,6 +46,7 @@ Open `index.html` in a browser, or publish this folder via **GitHub Pages** (Set
 - Responsive editorial layout with a refined type scale, generous spacing, layered ripple motifs and subtle brand-colour image treatments.
 - Keyboard-friendly mobile navigation with animated open/close states, Escape handling and visible focus styles.
 - Lightweight IntersectionObserver reveals and micro-interactions; all non-essential motion is disabled when `prefers-reduced-motion` is enabled.
+- WCAG AA contrast for text, form-field borders and focus rings (Bordeaux on light surfaces, light Champagne on dark ones); Dutch phrases are marked `lang="nl"`.
 - Semantic landmarks, a skip link, labelled demo forms, live form-status messages and below-fold image lazy loading.
 - No frameworks, external JavaScript, backend or build step; the site remains a single static HTML file with local assets.
 
