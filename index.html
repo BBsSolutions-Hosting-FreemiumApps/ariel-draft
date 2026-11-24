@@ -682,7 +682,7 @@ footer{padding:60px 0 48px;}
       </ul>
     </nav>
     <p>© <span id="year">2026</span> Ohm Sweet Home · info@ohmsweethome.eu</p>
-    <p class="footer-note">Concept / proefdraft — this one-page website is a first draft for review. Fonts: Montserrat (OFL) for body text; EB Garamond (OFL) as a free stand-in for the licensed Advercase headline font. Colours: Bordeaux #5D1837 · Champagne #B49D6B · Warm White #F7F5F0 · Antraciet #343434 · Saliegroen #77816A.</p>
+    <p class="footer-note">Concept / <span lang="nl">proefdraft</span> — this one-page website is a first draft for review. Fonts: Montserrat (OFL) for body text; EB Garamond (OFL) as a free stand-in for the licensed Advercase headline font. Colours: Bordeaux #5D1837 · Champagne #B49D6B · Warm White #F7F5F0 · Antraciet #343434 · Saliegroen #77816A.</p>
   </div>
 </footer>
 
@@ -761,6 +761,9 @@ footer{padding:60px 0 48px;}
     var success=form.querySelector('.form-success');
     success.setAttribute('role','status');
     success.setAttribute('aria-live','polite');
+    function hideSuccess(){success.classList.remove('is-visible');}
+    form.addEventListener('invalid',hideSuccess,true);
+    form.addEventListener('input',hideSuccess);
     form.addEventListener('submit',function(event){
       event.preventDefault();
       success.classList.add('is-visible');
