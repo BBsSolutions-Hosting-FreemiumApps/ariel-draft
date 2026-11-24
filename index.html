@@ -10,7 +10,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bordeaux:#5D1837;
@@ -241,7 +241,10 @@ body{line-height:1.75;text-rendering:optimizeLegibility;overflow-x:hidden;}
 ::selection{background:var(--champagne-light);color:var(--bordeaux);}
 a,button,input,textarea{-webkit-tap-highlight-color:transparent;}
 a{transition:color .25s ease,text-decoration-color .25s ease;}
-:focus-visible{outline:3px solid var(--champagne);outline-offset:4px;}
+:focus-visible{outline:3px solid var(--bordeaux);outline-offset:4px;}
+.contact :focus-visible,footer :focus-visible{outline-color:var(--champagne-light);}
+.contact .form-card :focus-visible{outline-color:var(--bordeaux);}
+main:focus{outline:none;}
 .skip-link{
   position:fixed;top:12px;left:12px;z-index:1000;padding:12px 18px;
   border-radius:8px;background:var(--bordeaux);color:var(--warm-white);
@@ -391,12 +394,12 @@ p{max-width:66ch;}
 .field:nth-child(3),.demo-form>.btn,.form-note,.form-success{grid-column:1/-1;}
 .field label{margin-bottom:9px;font-size:.66rem;letter-spacing:.13em;line-height:1.5;}
 .field input,.field textarea{
-  min-height:54px;padding:15px 17px;border:1px solid #C9C2B7;border-radius:9px;
+  min-height:54px;padding:15px 17px;border:1px solid #8A857C;border-radius:9px;
   background:var(--paper);font-size:1rem;line-height:1.5;
   transition:border-color .25s ease,box-shadow .25s ease,background-color .25s ease;
 }
-.field input:hover,.field textarea:hover{border-color:var(--champagne);}
-.field input:focus,.field textarea:focus{border-color:var(--bordeaux);outline:3px solid rgba(180,157,107,.3);box-shadow:0 0 0 1px var(--bordeaux);}
+.field input:hover,.field textarea:hover{border-color:var(--bordeaux);}
+.field input:focus,.field textarea:focus{border-color:var(--bordeaux);outline:3px solid var(--bordeaux);outline-offset:2px;}
 .field textarea{min-height:150px;}
 .demo-form>.btn{justify-self:start;margin-top:4px;}
 .form-note{margin-top:-4px;color:var(--ink-muted);line-height:1.6;}
@@ -426,7 +429,7 @@ p{max-width:66ch;}
 .contact .form-card h3{color:var(--bordeaux);}
 footer{padding:60px 0 48px;}
 .footer-inner{gap:32px;}
-.footer-inner>img{height:52px;filter:brightness(0) invert(1);opacity:.82;}
+.footer-inner>img{width:auto;height:52px;filter:brightness(0) invert(1);opacity:.82;}
 .footer-nav{gap:28px;}
 .footer-nav a{font-size:.66rem;text-underline-offset:5px;}
 .footer-note{margin-top:12px;padding-top:26px;color:rgba(247,245,240,.72);line-height:1.8;}
@@ -452,7 +455,7 @@ footer{padding:60px 0 48px;}
   .nav-links,.nav-links.open{
     display:flex;position:absolute;top:100%;left:0;right:0;
     flex-direction:column;align-items:stretch;gap:0;padding:14px clamp(24px,4vw,48px) 24px;
-    border-bottom:1px solid var(--line);background:rgba(247,245,240,.98);
+    border-bottom:1px solid var(--line);background:var(--warm-white);
     box-shadow:0 24px 36px -28px rgba(52,52,52,.45);
   }
   .nav-links{
@@ -531,12 +534,12 @@ footer{padding:60px 0 48px;}
 <body>
 
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<div class="concept-bar">Concept <span class="dot">·</span> Proefdraft — this website is a draft, not final yet</div>
+<aside class="concept-bar" aria-label="Draft notice">Concept <span class="dot" aria-hidden="true">·</span> <span lang="nl">Proefdraft</span> — this website is a draft, not final yet</aside>
 
 <header class="site-header">
   <nav class="nav-inner" aria-label="Main navigation">
     <a class="nav-logo" href="#home" aria-label="Ohm Sweet Home — home">
-      <img src="assets/logo.svg" alt="Ohm Sweet Home logo">
+      <img src="assets/logo.svg" alt="Ohm Sweet Home logo" width="1281" height="520">
     </a>
     <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
       <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
@@ -569,7 +572,7 @@ footer{padding:60px 0 48px;}
         <path d="M 196 220 A 104 104 0 0 1 404 220" fill="none" stroke="#B49D6B" stroke-width="18" stroke-linecap="round"/>
         <path d="M 242 220 A 58 58 0 0 1 358 220" fill="none" stroke="#5D1837" stroke-width="18" stroke-linecap="round"/>
       </svg>
-      <img src="assets/hero.jpg" alt="Ariël and Hero of Ohm Sweet Home, seated among singing bowls in a calm, meditative setting" width="1000" height="1638" fetchpriority="high" decoding="async">
+      <img src="assets/hero.jpg" alt="Ariël and Hero of Ohm Sweet Home, seated among singing bowls in a calm, meditative setting" width="1000" height="1637" fetchpriority="high" decoding="async">
     </figure>
   </div>
 </section>
@@ -610,11 +613,11 @@ footer{padding:60px 0 48px;}
       <p>Give your team or guests the opportunity to pause, recharge and reconnect. An experience that goes beyond the everyday and leaves a lasting impression.</p>
     </div>
     <figure class="exp-wide">
-      <img src="assets/team-journey.jpg" alt="A team sound journey: musicians with guitars and singing bowls, participants relaxing on mats" width="1600" height="1957" loading="lazy" decoding="async">
+      <img src="assets/team-journey.jpg" alt="A team sound journey: musicians with guitars and singing bowls, participants relaxing on mats" width="1206" height="1471" loading="lazy" decoding="async">
     </figure>
     <div class="placeholder">
-      <span class="ph-tag">Te vervolledigen</span>
-      <p><strong>Practical details</strong> — duration, requirements and group size (duur · benodigdheden · groepsgrootte) will be added here once confirmed.</p>
+      <span class="ph-tag" lang="nl">Te vervolledigen</span>
+      <p><strong>Practical details</strong> — duration, requirements and group size (<span lang="nl">duur · benodigdheden · groepsgrootte</span>) will be added here once confirmed.</p>
     </div>
     <p class="exp-cta"><a class="btn btn-primary" href="#contact">Send us a message</a></p>
   </div>
@@ -642,19 +645,19 @@ footer{padding:60px 0 48px;}
       </ul>
       <div class="form-card">
         <h3>Send us a message</h3>
-        <span class="form-sub">Name, email and your message — we will get back to you.</span>
+        <p class="form-sub">Name, email and your message — we will get back to you. Fields marked * are required.</p>
         <form class="demo-form" action="#" method="post">
           <div class="field">
-            <label for="ct-name">Name <span class="req">*</span></label>
+            <label for="ct-name">Name <span class="req" aria-hidden="true">*</span></label>
             <input type="text" id="ct-name" name="name" required autocomplete="name">
           </div>
           <div class="field">
-            <label for="ct-email">Email address <span class="req">*</span></label>
+            <label for="ct-email">Email address <span class="req" aria-hidden="true">*</span></label>
             <input type="email" id="ct-email" name="email" required autocomplete="email">
           </div>
           <div class="field">
-            <label for="ct-message">Message <span class="req">*</span></label>
-            <textarea id="ct-message" name="message" required></textarea>
+            <label for="ct-message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="ct-message" name="message" rows="5" required></textarea>
           </div>
           <button type="submit" class="btn btn-champagne">Send Message</button>
           <p class="form-note">Draft: this form is not connected to a mailbox yet.</p>
@@ -669,7 +672,7 @@ footer{padding:60px 0 48px;}
 
 <footer>
   <div class="container footer-inner">
-    <img src="assets/logo-icon.svg" alt="Ohm Sweet Home ripple icon">
+    <img src="assets/logo-icon.svg" alt="" width="600" height="420" loading="lazy" decoding="async">
     <nav aria-label="Footer navigation">
       <ul class="footer-nav">
         <li><a href="#home">Home</a></li>
@@ -679,7 +682,7 @@ footer{padding:60px 0 48px;}
       </ul>
     </nav>
     <p>© <span id="year">2026</span> Ohm Sweet Home · info@ohmsweethome.eu</p>
-    <p class="footer-note">Concept / proefdraft — this one-page website is a first draft for review. Fonts: Montserrat (OFL) for body text; EB Garamond (OFL) as a free stand-in for the licensed Advercase headline font. Colours: Bordeaux #5D1837 · Champagne #B49D6B · Warm White #F7F5F0 · Antraciet #343434 · Saliegroen #77816A.</p>
+    <p class="footer-note">Concept / <span lang="nl">proefdraft</span> — this one-page website is a first draft for review. Fonts: Montserrat (OFL) for body text; EB Garamond (OFL) as a free stand-in for the licensed Advercase headline font. Colours: Bordeaux #5D1837 · Champagne #B49D6B · Warm White #F7F5F0 · Antraciet #343434 · Saliegroen #77816A.</p>
   </div>
 </footer>
 
@@ -758,6 +761,9 @@ footer{padding:60px 0 48px;}
     var success=form.querySelector('.form-success');
     success.setAttribute('role','status');
     success.setAttribute('aria-live','polite');
+    function hideSuccess(){success.classList.remove('is-visible');}
+    form.addEventListener('invalid',hideSuccess,true);
+    form.addEventListener('input',hideSuccess);
     form.addEventListener('submit',function(event){
       event.preventDefault();
       success.classList.add('is-visible');
